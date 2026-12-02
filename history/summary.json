@@ -5,17 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.preview.avee.tech.ico",
     "slug": "client-api",
     "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.77%",
+    "uptimeDay": "85.33%",
+    "uptimeWeek": "97.90%",
+    "uptimeMonth": "99.52%",
+    "uptimeYear": "99.77%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-02": 211
+    }
   },
   {
     "name": "Screener API",
