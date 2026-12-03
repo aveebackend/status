@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.preview.avee.tech.ico",
     "slug": "client-api",
     "status": "degraded",
-    "uptime": "99.77%",
-    "uptimeDay": "85.33%",
-    "uptimeWeek": "97.90%",
-    "uptimeMonth": "99.52%",
-    "uptimeYear": "99.77%",
+    "uptime": "98.34%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "84.50%",
+    "uptimeMonth": "96.43%",
+    "uptimeYear": "98.34%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-02": 211
+      "2026-12-03": 1098,
+      "2026-12-02": 464
     }
   },
   {
@@ -42,9 +43,9 @@
     "url": "https://mcp.preview.avee.tech/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.preview.avee.tech.ico",
     "slug": "mcp",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -53,7 +54,9 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-03": 0
+    }
   },
   {
     "name": "Astra oracle",
@@ -150,9 +153,9 @@
     "url": "https://docs.preview.avee.tech/",
     "icon": "https://icons.duckduckgo.com/ip3/docs.preview.avee.tech.ico",
     "slug": "docs",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -161,6 +164,8 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-03": 0
+    }
   }
 ]
